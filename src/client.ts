@@ -74,9 +74,9 @@ export class LogChimpClient {
     this.#rawClient = new RawClient({
       ...buildCoreClientOptions(options, "LOG_CHIMP_LOG"),
       defaultHeaders: [
-        { name: "User-Agent", value: "LogChimpClient/0.6.8 TypeScript", schema: s.string() },
+        { name: "User-Agent", value: "LogChimpClient/0.6.12 TypeScript", schema: s.string() },
         { name: "X-APIMatic-Lang", value: "TypeScript", schema: s.string() },
-        { name: "X-APIMatic-Package-Version", value: "0.6.8", schema: s.string() },
+        { name: "X-APIMatic-Package-Version", value: "0.6.12", schema: s.string() },
         { name: "X-APIMatic-Gen-Version", value: "4.0.0", schema: s.string() },
         { name: "X-APIMatic-OS", value: host.operatingSystem(), schema: s.optional(s.string()) },
         { name: "X-APIMatic-Runtime", value: host.runtimeDescription(), schema: s.optional(s.string()) },
