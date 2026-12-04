@@ -34,15 +34,10 @@ Alternatively, to link a local copy of the repo:
 $ git clone https://www.github.com/logchimp/logchimp-typescript
 $ cd logchimp-typescript
 
-# With yarn
-$ pnpm link
-$ cd ../my-package
-$ pnpm link @logchimp/sdk
-
 # With pnpm
 $ pnpm link --global
 $ cd ../my-package
-$ pnpm link -—global @logchimp/sdk
+$ pnpm link --global @logchimp/sdk
 ```
 
 ## Running tests
