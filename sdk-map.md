@@ -8,8 +8,8 @@
 | --- | --- |
 | SDK display name | LogChimp |
 | Package | `log-chimp` |
-| Package version | `0.6.13` |
-| API spec version | `0.6.13` |
+| Package version | `0.6.14` |
+| API spec version | `0.6.14` |
 | Import specifier | `log-chimp` — the package root is the **only** entry. Deep imports (`log-chimp/models/...`) do not resolve; the `exports` map exposes `.` and `./package.json` and nothing else |
 | Module format | dual ESM + CommonJS, as folder dialects (`dist/esm`, `dist/commonjs`), each with its own `package.json` marker. No `.mjs`, `.cjs`, `.d.mts` or `.d.cts` files exist |
 | Node floor | `>=20.3` (`engines.node`) |
