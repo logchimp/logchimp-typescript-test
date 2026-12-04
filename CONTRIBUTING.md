@@ -54,19 +54,18 @@ $ pnpm run test
 
 ## Linting and formatting
 
-This repository uses [prettier](https://www.npmjs.com/package/prettier) and
-[eslint](https://www.npmjs.com/package/eslint) to format the code in the repository.
+This repository uses [biome](https://www.npmjs.com/package/biome) to format the code in the repository.
 
 To lint:
 
 ```sh
-$ pnpm lint
+$ pnpm check .
 ```
 
 To format and fix all lint issues automatically:
 
 ```sh
-$ pnpm fix
+$ pnpm biome format --write .
 ```
 
 ## Publishing and releases
